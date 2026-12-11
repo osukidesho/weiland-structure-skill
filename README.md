@@ -9,6 +9,7 @@ This skill provides a complete workflow ranging from macro-level three-act plot 
 
 Directory Structure
 
+'''ASCII
 weiland-structure-skill/                      # GitHub repository root  
 ├── .gitignore                                # Exclude OS temp files (.DS_Store, etc.)  
 ├── README.md                                 # Human-facing guide (outside skill dir, ignored by agent)  
@@ -21,7 +22,7 @@ weiland-structure-skill/                      # GitHub repository root
     └── templates/  
         ├── story-ledger.md                   # Master state ledger template (copied per new novel project)  
         └── audit-checklists.md               # Unified checklists for revision & structural diagnostics  
-    
+'''    
 Key Features
 
 • Macro Plot Architecture (01-story-structure.md): Organizes your story around the Three-Act Structure, ensuring strong hooks, plot points, midpoints, and climaxes.  
@@ -69,7 +70,7 @@ K.M. 와일랜드(K.M. Weiland)의 저서 《독자를 끝까지 붙잡는 이�
 
 디렉터리 구조 (Directory Structure)
 
-ASCII  
+'''ASCII  
 weiland-structure-skill/                      # GitHub 리포지토리 루트  
 ├── .gitignore                                # OS 임시파일(.DS_Store 등) 제외  
 ├── README.md                                 # 사람용 안내서 (스킬 폴더 밖이라 에이전트가 읽지 않음)  
@@ -82,7 +83,7 @@ weiland-structure-skill/                      # GitHub 리포지토리 루트
     └── templates/  
         ├── story-ledger.md                   # 새 소설 시작 시 복사해 쓸 상태 원장 원본  
         └── audit-checklists.md               # 퇴고·구조 진단용 통합 체크리스트  
-
+'''
 코드를 사용할 때는 주의가 필요합니다.  
 
 주요 기능 (Features)  
